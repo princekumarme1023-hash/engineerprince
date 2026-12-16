@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prince Engineering — Prince Kumar, Mechanical Engineer</title>
+<meta name="description" content="Portfolio of Prince Kumar, Mechanical Engineer in Burnaby, BC. Mechanical design, SolidWorks, GD&T, AutoCAD, FEA, and robotics work.">
+<style>
+  :root { color-scheme: light; --ink:#182233; --muted:#5a6b7d; --line:#d7e0ea; --bg:#f4f7fb; --panel:#eaf2f8; --accent:#0e7c7b; --accent2:#1f4e79; --amber:#f2a541; --coral:#e76f51; --violet:#6c5ce7; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif; color:var(--ink); background:var(--bg); line-height:1.55; }
+  header, main, footer { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 56px 20px 28px; border-bottom: 1px solid var(--line); }
+  h1 { font-size: 2.4rem; line-height:1.1; margin:0 0 8px; }
+  .field { font-size:1.15rem; color:var(--accent); margin:0 0 8px; font-weight:600; }
+  .schools { color:var(--muted); margin:0 0 12px; }
+  .summary { font-size:1.05rem; color:#333; max-width: 640px; margin:0 0 12px; }
+  .eyebrow { letter-spacing:.14em; text-transform:uppercase; font-size:.8rem; font-weight:700; color:var(--accent); margin:0 0 4px; }
+  h2 { font-size:1.35rem; margin: 40px 0 12px; }
+  h3 { margin:0 0 6px; }
+  p { margin: 0 0 12px; }
+  .muted { color:var(--muted); }
+  .subtitle { color:var(--muted); margin:0 0 18px; }
+  details { border:1px solid var(--line); border-radius:10px; padding:16px 18px; margin:0 0 14px; background:#fff; }
+  details summary { cursor:pointer; list-style:none; }
+  details summary::-webkit-details-marker { display:none; }
+  .card-context { display:block; color:var(--muted); font-weight:600; font-size:.9rem; margin-bottom:4px; }
+  .card-title { display:block; font-size:1.15rem; font-weight:700; margin-bottom:4px; }
+  .expand-hint { display:block; color:var(--accent); font-size:.9rem; font-weight:600; margin-top:8px; }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 0; padding:0; list-style:none; }
+  .tags li { border:1px solid var(--line); border-radius:999px; padding:3px 10px; font-size:.85rem; background:var(--panel); }
+  .placeholder { border:1px dashed #9aa5b1; border-radius:8px; background:var(--panel); color:var(--muted); padding:14px 16px; text-align:center; margin:14px 0; }
+  .placeholder img { width:100%; height:auto; display:block; border-radius:6px; }
+  .placeholder figcaption { margin-top:10px; font-size:.9rem; }
+  .dossier { display:grid; gap:18px; }
+  .dossier section { border-top:1px solid var(--line); padding-top:14px; }
+  .dossier h3 { font-size:1rem; }
+  .dossier h3 span { color:var(--accent); margin-right:8px; }
+  .dossier h4 { margin:14px 0 4px; font-size:.95rem; }
+  .employer { font-size:1.05rem; font-weight:700; margin:0 0 2px; }
+  .job-role { font-weight:600; margin:0 0 2px; }
+  .job-dates { color:var(--muted); margin:0 0 8px; }
+  ul { margin:0 0 12px; padding-left:20px; }
+  footer { border-top:1px solid var(--line); margin-top:44px; padding:24px 20px 56px; color:var(--muted); }
+  form label { display:block; font-weight:600; margin:12px 0 4px; }
+  form input, form textarea { width:100%; padding:10px; border:1px solid var(--line); border-radius:8px; font:inherit; }
+  form button { margin-top:14px; padding:10px 18px; border:0; border-radius:8px; background:var(--accent); color:#fff; font:inherit; cursor:pointer; }
+  .note { background:#fff8e1; border:1px solid #e8d27a; border-radius:8px; padding:12px 14px; }
+
+  /* Colour, layout unchanged */
+  body { background: linear-gradient(180deg, #eef4fa 0, #f4f7fb 320px, #ffffff 320px); }
+  header { background: linear-gradient(120deg, #0f2a44 0%, #1f4e79 55%, #0e7c7b 100%); color: #ffffff; border-radius: 0 0 18px 18px; padding: 56px 28px 32px; margin-top: 0; box-shadow: 0 10px 30px rgba(15,42,68,.22); }
+  header .field { color: #ffd166; }
+  header .schools { color: #dbeafe; }
+  header .summary { color: #f1f5f9; }
+  h1 { color: #ffffff; }
+  h2 { color: #0f2a44; border-left: 6px solid #f2a541; padding-left: 12px; }
+  .eyebrow { color: #0e7c7b; }
+  details { background: #ffffff; border-left: 6px solid #0e7c7b; box-shadow: 0 6px 18px rgba(15,42,68,.08); }
+  details:nth-of-type(2) { border-left-color: #e76f51; }
+  .card-title { color: #0f2a44; }
+  .card-context { color: #0e7c7b; }
+  .expand-hint { color: #e76f51; }
+  .tags li { background: #e0f2f1; border-color: #bfe3e2; color: #0b4f4a; font-weight: 600; }
+  .tags li:nth-child(2n) { background: #fff3d6; border-color: #f2d38a; color: #6b4a00; }
+  .tags li:nth-child(3n) { background: #e8eaf6; border-color: #c5cae9; color: #3730a3; }
+  .dossier section { background: #ffffff; border: 1px solid var(--line); border-top: 5px solid #1f4e79; border-radius: 12px; padding: 18px; box-shadow: 0 6px 18px rgba(15,42,68,.06); }
+  .dossier section:nth-child(2) { border-top-color: #0e7c7b; }
+  .dossier section:nth-child(3) { border-top-color: #f2a541; }
+  .dossier h3 span { background: #0f2a44; color: #ffd166; border-radius: 999px; padding: 2px 9px; margin-right: 10px; }
+  .dossier h4 { color: #0e7c7b; }
+  form button { background: linear-gradient(90deg, #0e7c7b, #1f4e79); font-weight: 700; }
+  form input, form textarea { border-color: #b9c9d9; background: #fbfdff; }
+  form input:focus, form textarea:focus { outline: 3px solid #ffd166; border-color: #0e7c7b; }
+  footer { color: #5a6b7d; }
+
+  /* Softer, less stark white — Project Highlights and main area */
+  body { background: #dce6ef; }
+  main { background: linear-gradient(180deg, #eef4f8 0, #f6f9fb 45%, #eef2f6 100%); border-radius: 18px; padding: 8px 28px 28px; box-shadow: 0 10px 28px rgba(15,42,68,.10); }
+  details { background: linear-gradient(180deg, #eef7f7 0, #f7fbfb 100%); border-color: #c3d9d9; }
+  details:nth-of-type(2) { background: linear-gradient(180deg, #fff4e0 0, #fffaf0 100%); border-color: #e8c98a; }
+  .placeholder { background: #e6edf3; border-color: #9fb3c4; }
+  .dossier section { background: #f2f7f9; }
+  form input, form textarea { background: #eef3f7; }
+  .note { background: #fff3d6; }
+
+  /* More colourful — layout and text unchanged */
+  body { background: linear-gradient(180deg, #cfe3f2 0, #d9ecec 45%, #fdeecb 100%); }
+  main { background: linear-gradient(180deg, #eaf4ff 0, #eafaf7 50%, #fff7e6 100%); }
+  h2 { background: linear-gradient(90deg, #0e7c7b, #1f4e79); -webkit-background-clip: text; background-clip: text; color: transparent; border-left-color: #e76f51; }
+  details { background: linear-gradient(180deg, #bfe8e7 0, #e6f7f6 100%); border: 2px solid #0e7c7b; }
+  details:nth-of-type(2) { background: linear-gradient(180deg, #ffd9a0 0, #fff1d6 100%); border: 2px solid #e76f51; }
+  .card-title { color: #0f2a44; }
+  .tags li { background: #0e7c7b; border-color: #0e7c7b; color: #ffffff; }
+  .tags li:nth-child(2n) { background: #e76f51; border-color: #e76f51; color: #ffffff; }
+  .tags li:nth-child(3n) { background: #6c5ce7; border-color: #6c5ce7; color: #ffffff; }
+  .placeholder { background: #fffbe8; border: 2px dashed #e76f51; }
+  .dossier section:nth-child(1) { background: linear-gradient(180deg, #dbeafe 0, #eff6ff 100%); border-top-color: #2563eb; }
+  .dossier section:nth-child(2) { background: linear-gradient(180deg, #ccfbf1 0, #f0fdfa 100%); border-top-color: #0e7c7b; }
+  .dossier section:nth-child(3) { background: linear-gradient(180deg, #fef3c7 0, #fffbeb 100%); border-top-color: #f59e0b; }
+  .dossier h3 span:nth-child(1) { background: #2563eb; }
+  .dossier h4 { color: #0f766e; }
+  form label { color: #0f2a44; }
+  form button { background: linear-gradient(90deg, #e76f51, #f2a541 55%, #0e7c7b); }
+  footer { color: #334155; }
+
+  /* More mix-up — varied colours per card, tag, heading and section */
+  main > h2:nth-of-type(1) { background: linear-gradient(90deg, #0e7c7b, #2563eb); -webkit-background-clip: text; background-clip: text; color: transparent; border-left-color: #0e7c7b; }
+  main > h2:nth-of-type(2) { background: linear-gradient(90deg, #e76f51, #b45309); -webkit-background-clip: text; background-clip: text; color: transparent; border-left-color: #f2a541; }
+  main > h2:nth-of-type(3) { background: linear-gradient(90deg, #6c5ce7, #db2777); -webkit-background-clip: text; background-clip: text; color: transparent; border-left-color: #6c5ce7; }
+  details:nth-of-type(1) .card-context { color: #0f766e; }
+  details:nth-of-type(2) .card-context { color: #c2410c; }
+  details:nth-of-type(1) .expand-hint { color: #2563eb; }
+  details:nth-of-type(2) .expand-hint { color: #be185d; }
+  .tags li:nth-child(6n+1) { background: #0e7c7b; border-color: #0e7c7b; color: #fff; }
+  .tags li:nth-child(6n+2) { background: #e76f51; border-color: #e76f51; color: #fff; }
+  .tags li:nth-child(6n+3) { background: #6c5ce7; border-color: #6c5ce7; color: #fff; }
+  .tags li:nth-child(6n+4) { background: #f59e0b; border-color: #f59e0b; color: #1f2937; }
+  .tags li:nth-child(6n+5) { background: #2563eb; border-color: #2563eb; color: #fff; }
+  .tags li:nth-child(6n+6) { background: #db2777; border-color: #db2777; color: #fff; }
+  .dossier section:nth-child(1) h4:nth-of-type(1) { color: #2563eb; }
+  .dossier section:nth-child(1) h4:nth-of-type(2) { color: #0e7c7b; }
+  .dossier section:nth-child(1) h4:nth-of-type(3) { color: #db2777; }
+  .dossier section:nth-child(1) h4:nth-of-type(4) { color: #c2410c; }
+  .dossier section:nth-child(2) .employer:nth-of-type(1) { color: #0f766e; }
+  .dossier section:nth-child(2) .job-role { color: #6c5ce7; }
+  form label:nth-of-type(1) { color: #0e7c7b; }
+  form label:nth-of-type(2) { color: #e76f51; }
+  form label:nth-of-type(3) { color: #6c5ce7; }
+  .placeholder figcaption { color: #7c2d12; font-weight: 600; }
+
+  /* Added sections — verified facts only, no new claims */
+  .stats { display:grid; grid-template-columns: repeat(4, 1fr); gap:12px; margin: 18px 0 6px; }
+  .stat { border-radius:14px; padding:16px 14px; text-align:center; color:#fff; box-shadow: 0 8px 18px rgba(15,42,68,.14); }
+  .stat:nth-child(1) { background: linear-gradient(135deg, #0e7c7b, #2563eb); }
+  .stat:nth-child(2) { background: linear-gradient(135deg, #e76f51, #f59e0b); }
+  .stat:nth-child(3) { background: linear-gradient(135deg, #6c5ce7, #db2777); }
+  .stat:nth-child(4) { background: linear-gradient(135deg, #0f2a44, #0e7c7b); }
+  .stat b { display:block; font-size:1.6rem; line-height:1.1; }
+  .stat span { font-size:.85rem; opacity:.95; }
+  .placeholder svg { width:100%; height:auto; display:block; border-radius:6px; }
+  .how { display:grid; grid-template-columns: repeat(4, 1fr); gap:12px; margin: 6px 0 24px; }
+  .how div { border-radius:12px; padding:14px; background:#fff; border-top:5px solid #0e7c7b; box-shadow: 0 6px 16px rgba(15,42,68,.08); }
+  .how div:nth-child(2) { border-top-color:#e76f51; }
+  .how div:nth-child(3) { border-top-color:#6c5ce7; }
+  .how div:nth-child(4) { border-top-color:#f59e0b; }
+  .how b { display:block; margin-bottom:4px; color:#0f2a44; }
+  .banner { background: linear-gradient(90deg, #0f2a44, #0e7c7b, #e76f51); color:#fff; border-radius:14px; padding:18px 20px; margin: 8px 0 24px; text-align:center; font-weight:700; }
+  .banner span { display:block; font-weight:500; opacity:.92; margin-top:4px; }
+  @media (max-width: 640px) { .stats, .how { grid-template-columns: repeat(2, 1fr); } }
+
+  /* Opening animation, like Brandon's site — gentle, no content change */
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes popIn { from { opacity: 0; transform: scale(.92); } to { opacity: 1; transform: scale(1); } }
+  @keyframes floatSoft { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+  header { animation: fadeUp .7s ease both; }
+  main { animation: fadeIn .8s ease both; }
+  .stats { animation: fadeUp .7s .15s ease both; }
+  .stat { animation: popIn .55s ease both; }
+  .stat:nth-child(2) { animation-delay: .1s; }
+  .stat:nth-child(3) { animation-delay: .2s; }
+  .stat:nth-child(4) { animation-delay: .3s; }
+  main > h2 { animation: fadeUp .6s ease both; }
+  details { animation: fadeUp .65s ease both; transition: transform .25s ease, box-shadow .25s ease; }
+  details:hover { transform: translateY(-3px); box-shadow: 0 12px 26px rgba(15,42,68,.16); }
+  details:nth-of-type(2) { animation-delay: .12s; }
+  .placeholder svg { animation: floatSoft 5s ease-in-out infinite; }
+  .tags li { transition: transform .2s ease; }
+  .tags li:hover { transform: translateY(-2px) scale(1.04); }
+  form button { transition: transform .2s ease, filter .2s ease; }
+  form button:hover { transform: translateY(-2px); filter: brightness(1.08); }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+
+  .resume-btn { display:inline-block; background:#ffd166; color:#0f2a44; font-weight:800; text-decoration:none; padding:11px 20px; border-radius:999px; margin-top:6px; box-shadow: 0 6px 16px rgba(0,0,0,.22); transition: transform .2s ease, filter .2s ease; }
+  .resume-btn:hover { transform: translateY(-2px); filter: brightness(1.05); }
+
+  /* DARK THEME + cool animation — overrides the light/colourful styles above */
+  :root { color-scheme: dark; --ink:#eaf2f8; --muted:#a9bccf; --line:#2a3b52; --bg:#0b1220; --panel:#16233a; --accent:#2dd4bf; }
+  body { background: #0b1220 !important; background-image: radial-gradient(700px 300px at 15% 0%, rgba(45,212,191,.22), transparent 60%), radial-gradient(700px 300px at 85% 10%, rgba(108,92,231,.28), transparent 60%) !important; color: #eaf2f8; }
+  header { background: linear-gradient(120deg, #0f2a44, #123a5e 45%, #0e7c7b 80%, #6c5ce7) !important; background-size: 200% 200% !important; animation: gradientShift 9s ease-in-out infinite alternate; border: 1px solid #2a3b52; }
+  header .field { color: #ffd166 !important; }
+  header .schools { color: #cbd5e1 !important; }
+  header .summary { color: #e2e8f0 !important; }
+  h1 { color: #ffffff !important; text-shadow: 0 4px 24px rgba(45,212,191,.35); }
+  main { background: linear-gradient(180deg, #101a2e 0, #0d1626 55%, #111c31 100%) !important; border: 1px solid #22344f; }
+  h2 { color: #ffffff !important; }
+  main > h2:nth-of-type(1), main > h2:nth-of-type(2), main > h2:nth-of-type(3) { background: linear-gradient(90deg, #2dd4bf, #60a5fa, #f2a541) !important; -webkit-background-clip: text !important; background-clip: text !important; color: transparent !important; }
+  .muted, .subtitle, .job-dates { color: #a9bccf !important; }
+  .stats .stat { filter: saturate(1.15); }
+  details { background: linear-gradient(180deg, #16233a, #121e33) !important; border: 1px solid #2a3b52 !important; border-left: 6px solid #2dd4bf !important; color: #eaf2f8; }
+  details:nth-of-type(2) { background: linear-gradient(180deg, #2a1e2e, #1a1626) !important; border-left-color: #e76f51 !important; }
+  .card-title { color: #ffffff !important; }
+  .card-context { color: #2dd4bf !important; }
+  .dossier section { background: linear-gradient(180deg, #16233a, #121e33) !important; border-color: #2a3b52 !important; }
+  .dossier section:nth-child(1), .dossier section:nth-child(2), .dossier section:nth-child(3) { background: linear-gradient(180deg, #16233a, #121e33) !important; }
+  .dossier h4 { color: #2dd4bf !important; }
+  .employer { color: #ffffff !important; }
+  .job-role { color: #ffd166 !important; }
+  .placeholder { background: #0f1c30 !important; border-color: #2dd4bf !important; }
+  .placeholder figcaption { color: #fde68a !important; }
+  .how div { background: #16233a !important; color: #eaf2f8; border-color: #2a3b52; }
+  .how b { color: #ffd166 !important; }
+  .banner { filter: saturate(1.2); }
+  form input, form textarea { background: #0f1c30 !important; border-color: #2a3b52 !important; color: #eaf2f8 !important; }
+  form label { color: #eaf2f8 !important; }
+  .note { background: #2a2113 !important; border-color: #f2a541 !important; color: #fef3c7 !important; }
+  footer { color: #94a3b8 !important; }
+  .sublink a { display:inline-block; margin-top:14px; padding:9px 16px; border-radius:999px; border:1px solid #2dd4bf; color:#2dd4bf; font-weight:700; text-decoration:none; background: rgba(45,212,191,.10); transition: transform .2s ease, background .2s ease; }
+  .sublink a:hover { transform: translateY(-2px) scale(1.03); background: rgba(45,212,191,.22); color:#ffffff; }
+  .nav { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+  .nav a { color:#ffffff; text-decoration:none; font-weight:700; border:1px solid rgba(255,255,255,.35); padding:7px 14px; border-radius:999px; background: rgba(255,255,255,.08); transition: transform .2s ease, background .2s ease; }
+  .nav a:hover { transform: translateY(-2px); background: rgba(255,255,255,.18); }
+  @keyframes gradientShift { from { background-position: 0% 50%; } to { background-position: 100% 50%; } }
+  @keyframes glowPulse { 0%, 100% { box-shadow: 0 10px 30px rgba(15,42,68,.22); } 50% { box-shadow: 0 10px 36px rgba(45,212,191,.35); } }
+  @keyframes swing { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+  header { animation: fadeUp .7s ease both, gradientShift 9s ease-in-out infinite alternate, glowPulse 5s ease-in-out infinite; }
+  .placeholder svg { transform-origin: 50% 50%; animation: floatSoft 5s ease-in-out infinite, swing 7s ease-in-out infinite; }
+  details[open ] > *:not(summary) { animation: fadeUp .45s ease both; }
+  .resume-btn { animation: popIn .6s .35s ease both; }
+
+  .video-card { background: linear-gradient(180deg, #16233a, #121e33); border:1px solid #2a3b52; border-left:6px solid #db2777; border-radius:12px; padding:18px; margin:18px 0; }
+  .video-placeholder { position:relative; border-radius:10px; overflow:hidden; background: linear-gradient(120deg,#0f2a44,#6c5ce7 55%,#db2777); aspect-ratio: 16 / 9; display:flex; align-items:center; justify-content:center; text-align:center; margin:14px 0; }
+  .video-placeholder span { color:#fff; font-weight:800; font-size:1.15rem; padding:0 20px; }
+  .play { width:72px; height:72px; border-radius:50%; background:#ffd166; color:#0f2a44; display:flex; align-items:center; justify-content:center; font-size:30px; margin:0 auto 12px; box-shadow: 0 8px 22px rgba(0,0,0,.35); }
+  .video-note { color:#a9bccf; }
+</style>
+</head>
+<body>
+<header>
+  <p class="eyebrow" style="color:#ffd166;">Prince Engineering</p>
+  <h1>Prince Kumar</h1>
+  <p class="field">Mechanical Engineer — Burnaby, BC</p>
+  <p class="schools">Bachelor&rsquo;s of Mechanical Engineering, Chandigarh University &middot; MBA, University Canada West</p>
+  <p class="summary">Mechanical Engineer with 3+ years of experience in mechanical design, drafting and manufacturing support, skilled in SolidWorks, GD&amp;T and 2D/3D design.</p>
+  <p class="summary">Strong in structural analysis and design for manufacturing, with added experience in automation and embedded systems. Seeking a mechanical design or automation engineering role.</p>
+  <p><a class="resume-btn" href="Prince_Kumar_Resume.pdf" download="Prince_Kumar_Resume.pdf">Download Resume (PDF)</a></p>
+  <nav class="nav" aria-label="Portfolio sections"><a href="#projects">Projects</a><a href="#videos">Videos</a><a href="#about">About</a><a href="#contact">Contact</a><a href="7-dof-robot-arm.html" target="_blank" rel="noopener">7-DOF Arm details &#8599;</a><a href="atv-design.html" target="_blank" rel="noopener">ATV details &#8599;</a></nav>
+</header>
+
+<main>
+<div class="stats">
+    <div class="stat"><b>3+ years</b><span>Design &amp; manufacturing support</span></div>
+    <div class="stat"><b>7-DOF</b><span>Robot arm project</span></div>
+    <div class="stat"><b>1 kg</b><span>Arm payload</span></div>
+    <div class="stat"><b>0.5 m</b><span>Arm reach</span></div>
+  </div>
+
+  <h2 id="projects">Project Highlights</h2>
+  <p class="subtitle">A selection of mechanical design and robotics projects.</p>
+  <p class="muted">The photos below are random placeholder photos only — they are not Prince&rsquo;s work and will be replaced with his real project photos and drawings later.</p>
+
+  <details open>
+    <summary>
+      <span class="card-context">Independent project &middot; SolidWorks, ROS 2</span>
+      <span class="card-title">7-DOF Robot Arm: Design and ROS 2 Simulation</span>
+      <span class="expand-hint">Click to expand</span>
+    </summary>
+    <figure class="placeholder">
+      <svg viewBox="0 0 800 450" role="img" aria-label="PLACEHOLDER 1 — placeholder, not Prince's work">
+      <defs><linearGradient id="gArm1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e7c7b"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
+      <rect width="800" height="450" fill="url(#gArm1)"/>
+      <circle cx="200" cy="225" r="90" fill="none" stroke="#ffffff" stroke-width="10" opacity="0.85"/>
+      <circle cx="200" cy="225" r="34" fill="#ffffff" opacity="0.9"/>
+      <path d="M200 225 L420 140 L600 210 L680 160" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" opacity="0.9"/>
+      <circle cx="420" cy="140" r="26" fill="#ffd166"/><circle cx="600" cy="210" r="26" fill="#ffffff"/>
+      <text x="400" y="360" text-anchor="middle" font-family="system-ui, sans-serif" font-size="34" font-weight="800" fill="#ffffff">PLACEHOLDER 1</text>
+      <text x="400" y="400" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" fill="#ffffff" opacity="0.92">Your 7-DOF arm photo goes here</text>
+    </svg>
+      <figcaption>Placeholder photo 1 only — not Prince&rsquo;s work. To be replaced with his real 7-DOF arm photo or drawing later.</figcaption>
+    </figure>
+    <figure class="placeholder">
+      <svg viewBox="0 0 800 450" role="img" aria-label="PLACEHOLDER 2 — placeholder, not Prince's work">
+      <defs><linearGradient id="gArm2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e76f51"/><stop offset="1" stop-color="#f59e0b"/></linearGradient></defs>
+      <rect width="800" height="450" fill="url(#gArm2)"/>
+      <circle cx="200" cy="225" r="90" fill="none" stroke="#ffffff" stroke-width="10" opacity="0.85"/>
+      <circle cx="200" cy="225" r="34" fill="#ffffff" opacity="0.9"/>
+      <path d="M200 225 L420 140 L600 210 L680 160" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" opacity="0.9"/>
+      <circle cx="420" cy="140" r="26" fill="#ffd166"/><circle cx="600" cy="210" r="26" fill="#ffffff"/>
+      <text x="400" y="360" text-anchor="middle" font-family="system-ui, sans-serif" font-size="34" font-weight="800" fill="#ffffff">PLACEHOLDER 2</text>
+      <text x="400" y="400" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" fill="#ffffff" opacity="0.92">Your 7-DOF arm drawing goes here</text>
+    </svg>
+      <figcaption>Placeholder photo 2 only — not Prince&rsquo;s work. To be deleted/replaced with his real 7-DOF arm photo or drawing later.</figcaption>
+    </figure>
+    <figure class="placeholder">
+      <svg viewBox="0 0 800 450" role="img" aria-label="PLACEHOLDER 3 — placeholder, not Prince's work">
+      <defs><linearGradient id="gArm3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6c5ce7"/><stop offset="1" stop-color="#db2777"/></linearGradient></defs>
+      <rect width="800" height="450" fill="url(#gArm3)"/>
+      <circle cx="200" cy="225" r="90" fill="none" stroke="#ffffff" stroke-width="10" opacity="0.85"/>
+      <circle cx="200" cy="225" r="34" fill="#ffffff" opacity="0.9"/>
+      <path d="M200 225 L420 140 L600 210 L680 160" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" opacity="0.9"/>
+      <circle cx="420" cy="140" r="26" fill="#ffd166"/><circle cx="600" cy="210" r="26" fill="#ffffff"/>
+      <text x="400" y="360" text-anchor="middle" font-family="system-ui, sans-serif" font-size="34" font-weight="800" fill="#ffffff">PLACEHOLDER 3</text>
+      <text x="400" y="400" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" fill="#ffffff" opacity="0.92">Your 7-DOF arm photo goes here</text>
+    </svg>
+      <figcaption>Placeholder photo 3 only — not Prince&rsquo;s work. To be deleted/replaced with his real 7-DOF arm photo or drawing later.</figcaption>
+    </figure>
+    <p>Designed a 7-DOF arm with a 1&nbsp;kg payload and 0.5&nbsp;m reach, using stepper-gearbox joints. Torque and load calculations were documented, and the arm was simulated in ROS&nbsp;2 before manufacturing.</p>
+    <ul>
+      <li><strong>GD&amp;T:</strong> Applied GD&amp;T to bearing seats, shaft bores and bolt patterns to control fit and alignment.</li>
+      <li><strong>Thermal analysis:</strong> Ran thermal analysis on motors and gearboxes to confirm safe operating temperatures.</li>
+      <li><strong>Torque verification:</strong> Verified every joint&rsquo;s torque against motor and gearbox ratings with margin.</li>
+    </ul>
+    <ul class="tags">
+      <li>SolidWorks</li><li>ROS 2</li><li>GD&amp;T</li><li>FEA</li><li>Torque / load calculations</li>
+    </ul>
+    <p class="sublink"><a href="7-dof-robot-arm.html" target="_blank" rel="noopener">Open 7-DOF arm details in a new window &#8599;</a></p>
+  </details>
+
+  <details>
+    <summary>
+      <span class="card-context">All India University Level &middot; Team of 8</span>
+      <span class="card-title">All-Terrain Vehicle (ATV) Design</span>
+      <span class="expand-hint">Click to expand</span>
+    </summary>
+    <figure class="placeholder">
+      <svg viewBox="0 0 800 450" role="img" aria-label="PLACEHOLDER — ATV — placeholder, not Prince's work">
+      <defs><linearGradient id="gAtv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2a44"/><stop offset="1" stop-color="#0e7c7b"/></linearGradient></defs>
+      <rect width="800" height="450" fill="url(#gAtv)"/>
+      <circle cx="200" cy="225" r="90" fill="none" stroke="#ffffff" stroke-width="10" opacity="0.85"/>
+      <circle cx="200" cy="225" r="34" fill="#ffffff" opacity="0.9"/>
+      <path d="M200 225 L420 140 L600 210 L680 160" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" opacity="0.9"/>
+      <circle cx="420" cy="140" r="26" fill="#ffd166"/><circle cx="600" cy="210" r="26" fill="#ffffff"/>
+      <text x="400" y="360" text-anchor="middle" font-family="system-ui, sans-serif" font-size="34" font-weight="800" fill="#ffffff">PLACEHOLDER — ATV</text>
+      <text x="400" y="400" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" fill="#ffffff" opacity="0.92">Your ATV frame photo goes here</text>
+    </svg>
+      <figcaption>Placeholder photo only — not Prince&rsquo;s work. To be replaced with his real ATV photo or drawing later.</figcaption>
+    </figure>
+    <p>Designed and tested the structural frame of an ATV, carrying out stress and load simulations and optimizing the frame for strength and weight.</p>
+    <ul>
+      <li><strong>Structural checks:</strong> Frame checked against static load guidelines, torsional rigidity and FEA analysis.</li>
+      <li><strong>Teamwork:</strong> Worked in a team of 8 on the design and testing of the frame.</li>
+    </ul>
+    <ul class="tags">
+      <li>FEA</li><li>Structural design</li>
+    </ul>
+    <p class="sublink"><a href="atv-design.html" target="_blank" rel="noopener">Open ATV details in a new window &#8599;</a></p>
+  </details>
+
+<h2 id="videos">Project Videos</h2>
+  <div class="video-card">
+    <p><strong>Making the projects — sped-up SolidWorks build</strong></p>
+    <div class="video-placeholder" role="img" aria-label="Video placeholder — no video added yet">
+      <div><div class="play">&#9654;</div><span>YOUR VIDEO GOES HERE</span><br><span style="font-weight:500; font-size:.95rem;">Sped-up SolidWorks parts &amp; assembly video</span></div>
+    </div>
+    <p class="video-note">No video has been added yet. This is a placeholder for the sped-up video you planned — about one hour of making parts and assembly, sped up to five to eight minutes. Send me the video file or link when it is ready and I will put it here so it plays on this page. You can add more videos in this same section later.</p>
+    <!-- To add a video later, replace the placeholder above with: <video controls src="project-video.mp4"></video> -->
+  </div>
+
+<h2>How I Work</h2>
+  <div class="how">
+    <div><b>1. Design</b>Parts and assemblies in SolidWorks and AutoCAD, with Fusion 360 where used.</div>
+    <div><b>2. Check</b>FEA, torque and load, and thermal checks, plus ROS 2 simulation for the arm.</div>
+    <div><b>3. Document</b>Drawings with GD&amp;T, dimensions and tolerances, and P&amp;ID layouts.</div>
+    <div><b>4. Build &amp; test</b>Hands-on setup, troubleshooting, and quality checks on the shop floor.</div>
+  </div>
+  <p><strong>Also in my background:</strong> steam generation plant (SGP) thermodynamics knowledge, setup-operator tool experience, and a team of 8 on the ATV frame.</p>
+
+  <p class="eyebrow">Dossier</p>
+  <h2 id="about">About Me</h2>
+  <div class="dossier">
+    <section>
+      <h3><span>01</span>Skills</h3>
+      <h4>Mechanical Design</h4>
+      <p>SolidWorks, 3D part modelling, mechanical assemblies, CAD design, GD&amp;T, FEA, AutoCAD, Fusion 360.</p>
+      <h4>Robotics &amp; Embedded</h4>
+      <p>ROS 2, MoveIt, URDF, ESP32, microcontrollers, servo and stepper motor integration, firmware, PlatformIO.</p>
+      <h4>Programming</h4>
+      <p>Python, C++, MATLAB.</p>
+      <h4>Manufacturing Support</h4>
+      <p>Setup-operator experience, including installing and checking production equipment, troubleshooting setup and production problems, and checking raw materials, machines and finished goods for quality and defects.</p>
+    </section>
+
+    <section>
+      <h3><span>02</span>Experience</h3>
+      <p class="employer">United Inframech, India</p>
+      <p class="job-role">Mechanical Engineer</p>
+      <p class="job-dates">October 2020 – November 2022</p>
+      <ul>
+        <li><strong>Design:</strong> Developed and optimized assemblies and mechanical components with SolidWorks and AutoCAD.</li>
+        <li><strong>P&amp;ID diagrams:</strong> Designed P&amp;ID diagrams of process and instrumentation layout.</li>
+        <li><strong>Teamwork:</strong> Worked with cross-functional teams to turn design ideas into products that could be manufactured, including technical drawings and CAD libraries.</li>
+      </ul>
+      <p class="employer">The Original Cakerie Ltd, Delta, Canada</p>
+      <p class="job-role">Setup Operator</p>
+      <p class="job-dates">March 2023 – April 2024</p>
+      <ul>
+        <li><strong>Equipment:</strong> Installed and checked production equipment per shift for safe operation.</li>
+        <li><strong>Troubleshooting:</strong> Helped troubleshoot setup and production problems to reduce downtime.</li>
+        <li><strong>Quality:</strong> Checked raw materials, machines and finished goods for quality and defects.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3><span>03</span>Education</h3>
+      <p><strong>Bachelor&rsquo;s of Mechanical Engineering</strong> — Chandigarh University, 2020.</p>
+      <p><strong>Master of Business Administration (MBA)</strong> — University Canada West, 2026.</p>
+      <p class="muted">Open to relocation across Canada. Eligible to work in Canada. References available upon request.</p>
+    </section>
+<section>
+      <h3><span>04</span>Timeline</h3>
+      <p><strong>2020</strong> — Bachelor&rsquo;s of Mechanical Engineering, Chandigarh University.</p>
+      <p><strong>2020 – 2022</strong> — Mechanical Engineer, United Inframech, India.</p>
+      <p><strong>2023 – 2024</strong> — Setup Operator, The Original Cakerie Ltd, Delta, Canada.</p>
+      <p><strong>2026</strong> — MBA, University Canada West.</p>
+    </section>
+  </div>
+
+  <div class="banner">Based in Burnaby, BC — open to relocation across Canada.<span>Eligible to work in Canada. References available upon request.</span></div>
+
+  <h2 id="contact">Get In Touch</h2>
+  <p>Use the form below to get in touch. Contact details will be confirmed before this site is published.</p>
+  <form>
+    <label for="name">01 NAME</label>
+    <input id="name" name="name" type="text" autocomplete="name">
+    <label for="email">02 EMAIL</label>
+    <input id="email" name="email" type="email" autocomplete="email">
+    <label for="message">03 MESSAGE</label>
+    <textarea id="message" name="message" rows="4"></textarea>
+    <button type="submit">Send message</button>
+  </form>
+  <p class="note"><strong>Draft only — not published.</strong> This page uses only Prince&rsquo;s own verified work and facts. No EIT registration is claimed. Project photos are random placeholders only and are not Prince&rsquo;s work.</p>
+</main>
+
+<footer>
+  <p>&copy; Prince Engineering — Prince Kumar, Portfolio draft. Project images and drawings to be added. No domain purchased yet.</p>
+</footer>
+</body>
+</html>
