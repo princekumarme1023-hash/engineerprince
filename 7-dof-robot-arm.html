@@ -1,52 +1,67 @@
 <!DOCTYPE html>
-<html lang="en-CA">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>7-DOF Robot Arm — Prince Kumar</title>
-<meta name="description" content="7-DOF robot arm designed by Prince Kumar: 1 kg payload, 0.5 m reach, SolidWorks, ROS 2, GD&T and FEA checks.">
+<html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7-DOF Robot Arm: Design and ROS 2 Simulation — Prince Kumar</title><meta name="description" content="7-DOF robot arm designed by Prince Kumar: 1 kg payload, 0.5 m reach, SolidWorks, ROS 2, GD&T and FEA checks.">
 <style>
-  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif; background:#0b1220; color:#eaf2f8; line-height:1.55; }
-  @keyframes fadeUp { from { opacity:0; transform: translateY(18px); } to { opacity:1; transform: translateY(0); } }
-  @keyframes gradientShift { from { background-position:0% 50%; } to { background-position:100% 50%; } }
-  header, main, footer { max-width:880px; margin:0 auto; padding:0 20px; }
-  header { background: linear-gradient(120deg,#0f2a44,#123a5e 45%,#0e7c7b 80%,#6c5ce7); background-size:200% 200%; animation: fadeUp .7s ease both, gradientShift 9s ease-in-out infinite alternate; border-radius:0 0 18px 18px; padding:48px 28px 28px; }
-  h1 { margin:0 0 8px; }
-  a { color:#2dd4bf; }
-  main { animation: fadeUp .7s .1s ease both; }
-  .card { background:#16233a; border:1px solid #2a3b52; border-left:6px solid #2dd4bf; border-radius:12px; padding:18px; margin:18px 0; }
-  .tags { display:flex; flex-wrap:wrap; gap:8px; padding:0; list-style:none; }
-  .tags li { border-radius:999px; padding:3px 10px; background:#0e7c7b; color:#fff; font-size:.85rem; }
-  .back, .resume-btn { display:inline-block; margin:14px 8px 0 0; padding:10px 18px; border-radius:999px; font-weight:700; text-decoration:none; }
-  .back { border:1px solid #2dd4bf; color:#2dd4bf; }
-  .resume-btn { background:#ffd166; color:#0f2a44; }
-  .note { background:#2a2113; border:1px solid #f2a541; color:#fef3c7; border-radius:8px; padding:12px 14px; }
-  svg { width:100%; height:auto; display:block; border-radius:8px; }
-  @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
-</style>
-</head>
-<body>
-<header>
-  <p><a href="index.html">&larr; Back to portfolio</a></p>
-  <h1>7-DOF Robot Arm: Design and ROS 2 Simulation</h1>
-  <p>Independent project &middot; SolidWorks, ROS 2</p>
-  <p><a class="resume-btn" href="Prince_Kumar_Resume.pdf" download="Prince_Kumar_Resume.pdf">Download Resume (PDF)</a></p>
-</header>
-<main>
-  <div class="card">
-    <svg viewBox="0 0 800 450" role="img" aria-label="Placeholder graphic, not Prince's work"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e7c7b"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs><rect width="800" height="450" fill="url(#g)"/><circle cx="200" cy="225" r="90" fill="none" stroke="#ffffff" stroke-width="10" opacity="0.85"/><circle cx="200" cy="225" r="34" fill="#ffffff" opacity="0.9"/><path d="M200 225 L420 140 L600 210 L680 160" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" opacity="0.9"/><text x="400" y="380" text-anchor="middle" font-family="system-ui, sans-serif" font-size="32" font-weight="800" fill="#ffffff">PLACEHOLDER — YOUR PHOTO HERE</text></svg>
-    <p><strong>Placeholder graphic only — not Prince&rsquo;s work.</strong> To be replaced with his real 7-DOF arm photo or drawing later.</p>
-    <p>Designed a 7-DOF arm with a 1&nbsp;kg payload and 0.5&nbsp;m reach, using stepper-gearbox joints. Torque and load calculations were documented, and the arm was simulated in ROS&nbsp;2 before manufacturing.</p>
-    <ul>
-      <li><strong>GD&amp;T:</strong> Applied GD&amp;T to bearing seats, shaft bores and bolt patterns to control fit and alignment.</li>
-      <li><strong>Thermal analysis:</strong> Ran thermal analysis on motors and gearboxes to confirm safe operating temperatures.</li>
-      <li><strong>Torque verification:</strong> Verified every joint&rsquo;s torque against motor and gearbox ratings with margin.</li>
-    </ul>
-    <ul class="tags"><li>SolidWorks</li><li>ROS 2</li><li>GD&amp;T</li><li>FEA</li><li>Torque / load calculations</li></ul>
-  </div>
-  <p class="note"><strong>Draft only — not published.</strong> This page uses only Prince&rsquo;s own verified work and facts. No EIT registration is claimed.</p>
-  <p><a class="back" href="index.html">&larr; Back to portfolio</a> <a class="back" href="atv-design.html" target="_blank" rel="noopener">ATV details in a new window &#8599;</a></p>
-</main>
-<footer><p>&copy; Prince Kumar — Portfolio draft.</p></footer>
-</body>
-</html>
+:root{color-scheme:dark}*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:#0b1220;color:#eaf2f8;line-height:1.6;background-image:radial-gradient(700px 320px at 15% 0%,rgba(45,212,191,.2),transparent 60%),radial-gradient(700px 320px at 85% 8%,rgba(108,92,231,.25),transparent 60%)}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}a{color:#2dd4bf}
+nav{position:sticky;top:0;background:rgba(11,18,32,.88);backdrop-filter:blur(12px);border-bottom:1px solid #263a56}
+nav .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:14px;padding-bottom:14px}
+.brand{font-weight:800;color:#fff;text-decoration:none}.brand span{color:#2dd4bf}
+.navlinks a{color:#eaf2f8;text-decoration:none;font-weight:650;padding:7px 13px;border-radius:999px}
+.navlinks a.resume{background:#ffd166;color:#0f2a44;font-weight:800}
+header{padding:56px 0 24px;animation:fadeUp .7s ease both}h1{color:#fff;font-size:clamp(2rem,5vw,3rem);line-height:1.12;margin:10px 0}
+.context{color:#2dd4bf;font-weight:750}
+.card{background:linear-gradient(180deg,#131f36,#101a2e);border:1px solid #263a56;border-radius:20px;padding:26px;margin:22px 0;animation:fadeUp .7s .1s ease both}
+figure{margin:0 0 20px;border-radius:14px;overflow:hidden;position:relative}figure img{width:100%;display:block}
+figcaption{padding:10px 16px;background:rgba(8,13,24,.9);color:#fde68a;font-size:.88rem;font-weight:650}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:700px){.gallery{grid-template-columns:1fr}}
+.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}.tags li{background:#0e7c7b;color:#fff;border-radius:999px;padding:4px 12px;font-size:.85rem;font-weight:700}
+.tags li:nth-child(2n){background:#c7502f}.tags li:nth-child(3n){background:#5b4bc4}
+.btn{display:inline-block;padding:11px 20px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.primary{background:#ffd166;color:#0f2a44}.ghost{border:1px solid #2dd4bf;color:#2dd4bf}
+footer{border-top:1px solid #263a56;margin-top:48px;padding:24px 0 42px;color:#a9bccf}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Robotics HUD background — original CSS/SVG schematics, no copyrighted artwork */
+body{position:relative;background:#050b16}
+body::before,body::after{content:"";position:fixed;inset:0;pointer-events:none}
+body::before{z-index:0;background-image:
+radial-gradient(680px 420px at 86% 12%,rgba(56,189,248,.17),transparent 62%),
+radial-gradient(620px 420px at 8% 88%,rgba(45,212,191,.11),transparent 62%),
+radial-gradient(520px 320px at 50% 42%,rgba(37,99,235,.08),transparent 65%),
+linear-gradient(rgba(56,189,248,.075) 1px,transparent 1px),
+linear-gradient(90deg,rgba(56,189,248,.075) 1px,transparent 1px),
+linear-gradient(rgba(125,211,252,.045) 1px,transparent 1px),
+linear-gradient(90deg,rgba(125,211,252,.045) 1px,transparent 1px);
+background-size:auto,auto,auto,160px 160px,160px 160px,32px 32px,32px 32px}
+body::after{z-index:0;opacity:.5;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%201440%20900%27%20preserveAspectRatio%3D%27xMidYMid%20slice%27%3E%0A%3Cg%20fill%3D%27none%27%20stroke%3D%27%2338bdf8%27%20stroke-width%3D%271.4%27%3E%0A%3Ccircle%20cx%3D%271185%27%20cy%3D%27175%27%20r%3D%2762%27%20stroke-opacity%3D%27.55%27%2F%3E%3Ccircle%20cx%3D%271185%27%20cy%3D%27175%27%20r%3D%2792%27%20stroke-opacity%3D%27.35%27%20stroke-dasharray%3D%2714%2010%27%2F%3E%0A%3Ccircle%20cx%3D%271185%27%20cy%3D%27175%27%20r%3D%27132%27%20stroke-opacity%3D%27.22%27%20stroke-dasharray%3D%273%209%27%2F%3E%3Ccircle%20cx%3D%271185%27%20cy%3D%27175%27%20r%3D%27170%27%20stroke-opacity%3D%27.14%27%2F%3E%0A%3Cpath%20d%3D%27M1185%205v70M1185%20275v70M1015%20175h70M1285%20175h70%27%20stroke-opacity%3D%27.4%27%2F%3E%0A%3Cpath%20d%3D%27M1123%20113l44%2044M1247%20113l-44%2044M1123%20237l44-44M1247%20237l-44-44%27%20stroke-opacity%3D%27.25%27%2F%3E%0A%3Ccircle%20cx%3D%27150%27%20cy%3D%27775%27%20r%3D%2748%27%20stroke-opacity%3D%27.4%27%2F%3E%3Ccircle%20cx%3D%27150%27%20cy%3D%27775%27%20r%3D%2778%27%20stroke-opacity%3D%27.25%27%20stroke-dasharray%3D%2712%209%27%2F%3E%0A%3Ccircle%20cx%3D%27150%27%20cy%3D%27775%27%20r%3D%27112%27%20stroke-opacity%3D%27.14%27%20stroke-dasharray%3D%273%208%27%2F%3E%0A%3Cpath%20d%3D%27M0%20620h210l55%2055h190M455%20675v90h150M0%20300h130l45-45h160%27%20stroke-opacity%3D%27.32%27%2F%3E%0A%3Cpath%20d%3D%27M1440%20560h-230l-50%2050h-210M950%20610v110H800M1440%20820h-300l-45-45h-180%27%20stroke-opacity%3D%27.28%27%2F%3E%0A%3Cpath%20d%3D%27M330%200v120l45%2045h130M1080%20900V790l-45-45H900%27%20stroke-opacity%3D%27.22%27%2F%3E%0A%3C%2Fg%3E%3Cg%20fill%3D%27%2367e8f9%27%3E%0A%3Ccircle%20cx%3D%271185%27%20cy%3D%27175%27%20r%3D%275%27%20fill-opacity%3D%27.8%27%2F%3E%3Ccircle%20cx%3D%27210%27%20cy%3D%27620%27%20r%3D%274%27%20fill-opacity%3D%27.7%27%2F%3E%3Ccircle%20cx%3D%27455%27%20cy%3D%27675%27%20r%3D%274%27%20fill-opacity%3D%27.7%27%2F%3E%0A%3Ccircle%20cx%3D%27605%27%20cy%3D%27765%27%20r%3D%274%27%20fill-opacity%3D%27.6%27%2F%3E%3Ccircle%20cx%3D%27130%27%20cy%3D%27300%27%20r%3D%274%27%20fill-opacity%3D%27.6%27%2F%3E%3Ccircle%20cx%3D%27335%27%20cy%3D%27255%27%20r%3D%274%27%20fill-opacity%3D%27.6%27%2F%3E%0A%3Ccircle%20cx%3D%271210%27%20cy%3D%27560%27%20r%3D%274%27%20fill-opacity%3D%27.6%27%2F%3E%3Ccircle%20cx%3D%27950%27%20cy%3D%27610%27%20r%3D%274%27%20fill-opacity%3D%27.6%27%2F%3E%3Ccircle%20cx%3D%27800%27%20cy%3D%27720%27%20r%3D%274%27%20fill-opacity%3D%27.55%27%2F%3E%0A%3Ccircle%20cx%3D%27150%27%20cy%3D%27775%27%20r%3D%274%27%20fill-opacity%3D%27.7%27%2F%3E%3C%2Fg%3E%0A%3Cg%20stroke%3D%27%237dd3fc%27%20stroke-width%3D%271.2%27%20stroke-opacity%3D%27.5%27%3E%3Cpath%20d%3D%27M90%20120h24M102%20108v24M640%2090h24M652%2078v24M1320%20700h24M1332%20688v24M520%20830h24M532%20818v24%27%2F%3E%3C%2Fg%3E%0A%3C%2Fsvg%3E") center/cover no-repeat;animation:hudPulse 9s ease-in-out infinite alternate}
+@keyframes hudPulse{from{opacity:.38}to{opacity:.56}}
+nav,header,main,footer{position:relative;z-index:1}
+nav{z-index:20;background:rgba(5,11,22,.88);border-bottom:1px solid rgba(56,189,248,.28);box-shadow:0 1px 18px rgba(56,189,248,.10)}
+.highlight,.card,.panel,.contact-card{background:linear-gradient(180deg,rgba(17,30,52,.92),rgba(11,20,38,.94));border-color:rgba(56,189,248,.26);box-shadow:0 14px 34px rgba(0,0,0,.34),inset 0 1px 0 rgba(125,211,252,.10)}
+.highlight:hover,.card:hover{border-color:rgba(103,232,249,.48);box-shadow:0 20px 44px rgba(0,0,0,.42),0 0 22px rgba(56,189,248,.14)}
+h1{text-shadow:0 0 26px rgba(56,189,248,.38),0 4px 28px rgba(45,212,191,.25)}
+.eyebrow,.context{color:#7dd3fc}
+</style></head><body>
+<nav><div class="wrap"><a class="brand" href="index.html">Prince <span>Engineering</span></a>
+<div class="navlinks"><a href="index.html#home">Home</a><a href="index.html#projects">Projects</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a><a class="resume" href="Prince_Kumar_Resume.pdf" download="Prince_Kumar_Resume.pdf">Resume</a></div></div></nav>
+<header class="wrap"><p class="context">Independent project · SolidWorks, ROS 2</p><h1>7-DOF Robot Arm: Design and ROS 2 Simulation</h1>
+<p><a class="btn primary" href="Prince_Kumar_Resume.pdf" download="Prince_Kumar_Resume.pdf">Download Resume (PDF)</a><a class="btn ghost" href="index.html#projects">← Back to projects</a></p></header>
+<main class="wrap"><div class="card">
+<figure><img src="images/gripper-placeholder.svg" alt="Placeholder — Prince's gripper picture goes here, first"><figcaption>Placeholder — gripper picture goes here first. Not Prince’s work yet.</figcaption></figure>
+<p>Designed a 7-DOF arm with a 1&nbsp;kg payload and 0.5&nbsp;m reach, using stepper-gearbox joints. Torque and load calculations were documented, and the arm was simulated in ROS&nbsp;2 before manufacturing.</p>
+<ul><li><strong>GD&amp;T:</strong> applied to bearing seats, shaft bores and bolt patterns to control fit and alignment.</li>
+<li><strong>Thermal analysis:</strong> motors and gearboxes checked for safe operating temperatures.</li>
+<li><strong>Torque verification:</strong> every joint checked against motor and gearbox ratings, with margin.</li></ul>
+<div class="gallery">
+<figure><img src="images/7dof-assembly-placeholder.svg" alt="Placeholder — full arm assembly picture"><figcaption>Placeholder — full assembly picture to come.</figcaption></figure>
+<figure><img src="images/7dof-detail-placeholder.svg" alt="Placeholder — detail, drawing or FEA picture"><figcaption>Placeholder — detail / drawing / FEA picture to come.</figcaption></figure>
+</div>
+<ul class="tags"><li>SolidWorks</li><li>ROS 2</li><li>GD&amp;T</li><li>FEA</li><li>Torque / load calculations</li></ul>
+<p><a class="btn ghost" href="atv-design.html" target="_blank" rel="noopener">ATV details ↗</a><a class="btn ghost" href="index.html#contact">Contact Prince</a></p>
+</div></main>
+<footer><div class="wrap"><p>© Prince Engineering — Prince Kumar · <a href="https://engineerprince.com">engineerprince.com</a> · <a href="mailto:prince.kumar.me1023@gmail.com">prince.kumar.me1023@gmail.com</a> · <a href="tel:+16723384089">672-338-4089</a></p>
+<p>Placeholder images are labelled and are not Prince’s work; real project pictures to come.</p></div></footer>
+</body></html>
