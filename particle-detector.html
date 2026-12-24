@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laser-Illuminated Particle Detector — Prince Kumar</title><meta name="description" content="Laser-illuminated particle detector (diffusion cloud chamber) built by Prince Kumar with Dr. Sonam Sharma, second place at Tech Invent 2017, Chandigarh University.">
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:#0b1220;color:#eaf2f8;line-height:1.6;background-image:radial-gradient(700px 320px at 15% 0%,rgba(45,212,191,.2),transparent 60%),radial-gradient(700px 320px at 85% 8%,rgba(108,92,231,.25),transparent 60%)}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}a{color:#2dd4bf}
+nav{position:sticky;top:0;background:rgba(11,18,32,.88);backdrop-filter:blur(12px);border-bottom:1px solid #263a56}
+nav .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:14px;padding-bottom:14px}
+.brand{font-weight:800;color:#fff;text-decoration:none}.brand span{color:#2dd4bf}
+.navlinks a{color:#eaf2f8;text-decoration:none;font-weight:650;padding:7px 13px;border-radius:999px}
+.navlinks a.resume{background:#ffd166;color:#0f2a44;font-weight:800}
+header{padding:56px 0 24px;animation:fadeUp .7s ease both}h1{color:#fff;font-size:clamp(2rem,5vw,3rem);line-height:1.12;margin:10px 0}
+.context{color:#2dd4bf;font-weight:750}
+.card{background:linear-gradient(180deg,#131f36,#101a2e);border:1px solid #263a56;border-radius:20px;padding:26px;margin:22px 0;animation:fadeUp .7s .1s ease both}
+figure{margin:0 0 20px;border-radius:14px;overflow:hidden;position:relative}figure img{width:100%;display:block}
+figcaption{padding:10px 16px;background:rgba(8,13,24,.9);color:#fde68a;font-size:.88rem;font-weight:650}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:700px){.gallery{grid-template-columns:1fr}}
+.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}.tags li{background:#0e7c7b;color:#fff;border-radius:999px;padding:4px 12px;font-size:.85rem;font-weight:700}
+.tags li:nth-child(2n){background:#c7502f}.tags li:nth-child(3n){background:#5b4bc4}
+.btn{display:inline-block;padding:11px 20px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.primary{background:#ffd166;color:#0f2a44}.ghost{border:1px solid #2dd4bf;color:#2dd4bf}
+footer{border-top:1px solid #263a56;margin-top:48px;padding:24px 0 42px;color:#a9bccf}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Robotics HUD background — original CSS/SVG schematics, no copyrighted artwork */
+body{position:relative;background:#050b16}
+body::before,body::after{content:"";position:fixed;inset:0;pointer-events:none}
+body::before{z-index:0;background-image:
+radial-gradient(680px 420px at 86% 12%,rgba(56,189,248,.17),transparent 62%),
+radial-gradient(620px 420px at 8% 88%,rgba(45,212,191,.11),transparent 62%),
+radial-gradient(520px 320px at 50% 42%,rgba(37,99,235,.08),transparent 65%),
+linear-gradient(rgba(56,189,248,.075) 1px,transparent 1px),
+linear-gradient(90deg,rgba(56,189,248,.075) 1px,transparent 1px),
+linear-gradient(rgba(125,211,252,.045) 1px,transparent 1px),
+linear-gradient(90deg,rgba(125,211,252,.045) 1px,transparent 1px);
+background-size:auto,auto,auto,160px 160px,160px 160px,32px 32px,32px 32px}
+body::after{z-index:0;opacity:.5;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%201440%20900%27%20preserveAspectRatio%3D%27xMidYMid%20slice%27%3E%0A%3Cg%20fill%3D%27none%27%20stroke%3D%27%2338bdf8%27%20stroke-width%3D%271.4%27%3E%0A%3Ccircle%20cx%3D%271185%27%20cy%3D%27175%27%20r%3D%2762%27%20stroke-opacity%3D%27.55%27%2F%3E%3Ccircle%20cx%3D%271185%27%20cy%3D%27175%27%20r%3D%2792%27%20stroke-opacity%3D%27.35%27%20stroke-dasharray%3D%2714%2010%27%2F%3E%0A%3Ccircle%20cx%3D%271185%27%20cy%3D%27175%27%20r%3D%27132%27%20stroke-opacity%3D%27.22%27%20stroke-dasharray%3D%273%209%27%2F%3E%3Ccircle%20cx%3D%271185%27%20cy%3D%27175%27%20r%3D%27170%27%20stroke-opacity%3D%27.14%27%2F%3E%0A%3Cpath%20d%3D%27M1185%205v70M1185%20275v70M1015%20175h70M1285%20175h70%27%20stroke-opacity%3D%27.4%27%2F%3E%0A%3Cpath%20d%3D%27M1123%20113l44%2044M1247%20113l-44%2044M1123%20237l44-44M1247%20237l-44-44%27%20stroke-opacity%3D%27.25%27%2F%3E%0A%3Ccircle%20cx%3D%27150%27%20cy%3D%27775%27%20r%3D%2748%27%20stroke-opacity%3D%27.4%27%2F%3E%3Ccircle%20cx%3D%27150%27%20cy%3D%27775%27%20r%3D%2778%27%20stroke-opacity%3D%27.25%27%20stroke-dasharray%3D%2712%209%27%2F%3E%0A%3Ccircle%20cx%3D%27150%27%20cy%3D%27775%27%20r%3D%27112%27%20stroke-opacity%3D%27.14%27%20stroke-dasharray%3D%273%208%27%2F%3E%0A%3Cpath%20d%3D%27M0%20620h210l55%2055h190M455%20675v90h150M0%20300h130l45-45h160%27%20stroke-opacity%3D%27.32%27%2F%3E%0A%3Cpath%20d%3D%27M1440%20560h-230l-50%2050h-210M950%20610v110H800M1440%20820h-300l-45-45h-180%27%20stroke-opacity%3D%27.28%27%2F%3E%0A%3Cpath%20d%3D%27M330%200v120l45%2045h130M1080%20900V790l-45-45H900%27%20stroke-opacity%3D%27.22%27%2F%3E%0A%3C%2Fg%3E%3Cg%20fill%3D%27%2367e8f9%27%3E%0A%3Ccircle%20cx%3D%271185%27%20cy%3D%27175%27%20r%3D%275%27%20fill-opacity%3D%27.8%27%2F%3E%3Ccircle%20cx%3D%27210%27%20cy%3D%27620%27%20r%3D%274%27%20fill-opacity%3D%27.7%27%2F%3E%3Ccircle%20cx%3D%27455%27%20cy%3D%27675%27%20r%3D%274%27%20fill-opacity%3D%27.7%27%2F%3E%0A%3Ccircle%20cx%3D%27605%27%20cy%3D%27765%27%20r%3D%274%27%20fill-opacity%3D%27.6%27%2F%3E%3Ccircle%20cx%3D%27130%27%20cy%3D%27300%27%20r%3D%274%27%20fill-opacity%3D%27.6%27%2F%3E%3Ccircle%20cx%3D%27335%27%20cy%3D%27255%27%20r%3D%274%27%20fill-opacity%3D%27.6%27%2F%3E%0A%3Ccircle%20cx%3D%271210%27%20cy%3D%27560%27%20r%3D%274%27%20fill-opacity%3D%27.6%27%2F%3E%3Ccircle%20cx%3D%27950%27%20cy%3D%27610%27%20r%3D%274%27%20fill-opacity%3D%27.6%27%2F%3E%3Ccircle%20cx%3D%27800%27%20cy%3D%27720%27%20r%3D%274%27%20fill-opacity%3D%27.55%27%2F%3E%0A%3Ccircle%20cx%3D%27150%27%20cy%3D%27775%27%20r%3D%274%27%20fill-opacity%3D%27.7%27%2F%3E%3C%2Fg%3E%0A%3Cg%20stroke%3D%27%237dd3fc%27%20stroke-width%3D%271.2%27%20stroke-opacity%3D%27.5%27%3E%3Cpath%20d%3D%27M90%20120h24M102%20108v24M640%2090h24M652%2078v24M1320%20700h24M1332%20688v24M520%20830h24M532%20818v24%27%2F%3E%3C%2Fg%3E%0A%3C%2Fsvg%3E") center/cover no-repeat;animation:hudPulse 9s ease-in-out infinite alternate}
+@keyframes hudPulse{from{opacity:.38}to{opacity:.56}}
+nav,header,main,footer{position:relative;z-index:1}
+nav{z-index:20;background:rgba(5,11,22,.88);border-bottom:1px solid rgba(56,189,248,.28);box-shadow:0 1px 18px rgba(56,189,248,.10)}
+.highlight,.card,.panel,.contact-card{background:linear-gradient(180deg,rgba(17,30,52,.92),rgba(11,20,38,.94));border-color:rgba(56,189,248,.26);box-shadow:0 14px 34px rgba(0,0,0,.34),inset 0 1px 0 rgba(125,211,252,.10)}
+.highlight:hover,.card:hover{border-color:rgba(103,232,249,.48);box-shadow:0 20px 44px rgba(0,0,0,.42),0 0 22px rgba(56,189,248,.14)}
+h1{text-shadow:0 0 26px rgba(56,189,248,.38),0 4px 28px rgba(45,212,191,.25)}
+.eyebrow,.context{color:#7dd3fc}
+</style></head><body>
+<nav><div class="wrap"><a class="brand" href="index.html">Prince <span>Engineering</span></a>
+<div class="navlinks"><a href="index.html#home">Home</a><a href="index.html#projects">Projects</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a><a class="resume" href="Prince_Kumar_Resume.pdf" download="Prince_Kumar_Resume.pdf">Resume</a></div></div></nav>
+<header class="wrap"><p class="context">Tech Invent 2017 · Chandigarh University · Second place</p><h1>Laser-Illuminated Particle Detector</h1>
+<p><a class="btn primary" href="Particle_Detector_Report_with_Certificate.pdf" target="_blank" rel="noopener">Open report + certificate (PDF) ↗</a><a class="btn ghost" href="index.html#projects">← Back to projects</a></p></header>
+<main class="wrap"><div class="card">
+<p>Prince Kumar and Dr. Sonam Sharma built a diffusion cloud chamber that makes the paths of charged particles visible. It won <strong>second place at Tech Invent 2017</strong> (31 March – 1 April 2017, Chandigarh University). They shared the work equally: Prince focused on building it, and Dr. Sharma focused on explaining it.</p>
+<figure><img src="images/particle-detector-certificate.jpg" alt="Tech Invent 2017 Certificate of Merit: Prince Kumar, particle detector event, 2nd position"><figcaption>Certificate of Merit — Tech Invent 2017, particle detector, 2nd position.</figcaption></figure>
+<ul class="tags"><li>Apparatus design &amp; construction</li><li>Heat transfer</li><li>Radiation physics</li><li>Teamwork</li><li>Technical presentation</li></ul>
+</div>
+<section class="card"><h2>How it works</h2><p>Alcohol vapour moves down from the top of the sealed chamber toward a cold base and becomes supersaturated. When a charged particle passes through, it leaves a trail of ions; droplets form on that trail and a laser spread into a thin sheet lights them up. Chambers like this are typically cooled with dry ice.</p></section>
+<section class="card"><h2>Design and construction</h2><ul>
+<li><strong>Chamber walls:</strong> clear acrylic or glass — seal the vapour and allow viewing.</li>
+<li><strong>Top pad:</strong> felt soaked in isopropanol (90% or higher) — holds the alcohol.</li>
+<li><strong>Base plate:</strong> aluminium with a matte black surface — transfers heat away.</li>
+<li><strong>Cooling:</strong> dry ice keeps the base cold.</li>
+<li><strong>Laser:</strong> low-power laser spread into a thin sheet just above the base to illuminate the tracks.</li></ul>
+<p>Build: fix the pad inside the top, seal the clear walls to the base plate, set the plate on dry ice, and aim the laser just above the base.</p></section>
+<section class="card"><h2>Testing — typical values</h2><p>The report is honest about its numbers: the values below are <strong>typical values for a chamber like this, not taken from Prince's own build records</strong>.</p><ul>
+<li>Base temperature: about −30&nbsp;°C or colder (typical).</li>
+<li>Time until first track: about 5 to 15 minutes (typical).</li>
+<li>Expected tracks: short thick (alpha), thin or crooked (electrons), long straight (muons).</li></ul>
+<p>Common problems are a base that is not cold enough, fog, and faint tracks; better contact with the dry ice, a tight seal, and a dark room help.</p></section>
+<section class="card"><h2>Documentation</h2><p>Full report with certificate: <a href="Particle_Detector_Report_with_Certificate.pdf" target="_blank" rel="noopener">Particle_Detector_Report_with_Certificate.pdf</a>. Reference cited in the report: Grupen &amp; Shwartz (2008), <em>Particle detectors</em> (2nd ed.), Cambridge University Press. The schematic in the report is a theoretical diagram, not to scale.</p>
+<p><a class="btn ghost" href="atv-design.html" target="_blank" rel="noopener">ATV details ↗</a><a class="btn ghost" href="index.html#contact">Contact Prince</a></p></section>
+</main>
+<footer><div class="wrap"><p>© Prince Engineering — Prince Kumar · <a href="https://engineerprince.com">engineerprince.com</a> · <a href="mailto:prince.kumar.me1023@gmail.com">prince.kumar.me1023@gmail.com</a> · <a href="tel:+16723384089">672-338-4089</a></p>
+<p>Prince Engineering — mechanical design, robotics and manufacturing.</p></div></footer>
+</body></html>
